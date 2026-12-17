@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Javascript Tutorial</title>
+    <script type="text/javascript" src="script.js"></script>
+</head>
+<body>
+    <h1>Javascript functions</h1>
+    <p>Finding the largest number</p>
+    <script type="text/javascript">
+      function myfunction(){
+        let max = -Infinity;
+        for (const i = 0; i < arguments.length; i++){
+            if (max > arguments[i]){
+                max = arguments[i];
+            }
+        }
+        return max;
+      }
+      console.log(myfunction(4,6,3,6,8,0))
+
+    </script>
+</body>
+</html>

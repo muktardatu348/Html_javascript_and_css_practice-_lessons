@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Second template using</title>
+</head>
+<body>
+    <h1>Javascript Template second example</h1>
+    <p id="demo"></p>
+    <p id="demo1"></p>
+    <p id="demo2"></p>
+    <p id="demo3"></p>
+    <p id="demo4"></p>
+    <p> id="demo"></p>
+    <p id="demo5"></p>
+    <p id="demo2"></p>
+    <p id="demo3"></p>
+    <p id="demo4"></p>
+    <script>
+        let tex = "Fruits And Vegetables";
+        let Fruits = ["Banana", "Apple", "Orange", "Mango"];
+        let text = `<h1> ${tex} </h1> <ul>`;
+
+        for (const Fruit of Fruits){
+            text += `<li> ${Fruit} </li>`
+        }
+
+        text += `</ul>`
+
+        document.getElementById("demo").innerHTML = text;
+
+        document.getElementById("demo1").innerHTML = tex.charAt(0);
+        document.getElementById("demo3").innerHTML = tex.charCodeAt(4) + "<br>";
+        document.getElementById("demo2").innerHTML = tex.codePointAt(4);
+        document.getElementById("demo3").innerHTML = tex.at(3);
+        let fltrd = tex[4];
+        document.getElementById("demo5").innerHTML = fltrd;
+
+        let text0 = "Please locate where 'locate' occurs!";
+let index = text0.lastIndexOf("locate", 15);
+document.getElementById("demo5").innerHTML = index; 
+
+        //document.getElementById("demo4").innerHTML = tex[4];
+    </script>
+</body>
+</html>

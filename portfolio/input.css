@@ -1,0 +1,8 @@
+@import "tailwindcss";
+.grid h1{
+    font-weight: bold;
+    color: black;
+}
+.grid p{
+    color:gray;
+}

@@ -1,0 +1,143 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    background-attachment: fixed;
+    padding-top: 140px;
+    margin: 0;
+    
+}
+header{
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bolder;
+    text-transform: uppercase;
+    text-align: center;
+    background: brown;
+    padding: 0 0 5px 10px;
+    margin: 0 0 30px 0;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 9999;
+    overflow: hidden;
+}
+h1{
+    font-weight: 900;
+    font-size: 24px;
+}
+ img{
+    border-radius: 10px;
+}
+#defnSection{
+    line-height: 1.6em;
+}
+#interestSection{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    width: 80%;
+    margin: auto;
+}
+.allListItems{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    width: 80%;
+    margin: 0;
+}
+#network{
+    background: goldenrod;
+    padding: 10px;
+    margin: 0 10px 0 0;
+    border-radius: 5px;
+    list-style: none;
+}
+#appl{
+    background: goldenrod;
+    padding: 10px;
+    margin: 0 10px 0 0;
+    border-radius: 5px;
+    list-style: none;
+}
+#endpoint{
+    background: goldenrod;
+    padding: 10px;
+    margin: 0 10px 0 0;
+    border-radius: 5px;
+    list-style: none;
+}
+#cloud{
+    background: goldenrod;
+    padding: 10px;
+    margin: 0 10px 0 0;
+    border-radius: 5px;
+    list-style: none;
+}
+#info{
+    background: goldenrod;
+    padding: 10px;
+    margin: 0 10px 0 0;
+    border-radius: 5px;
+    list-style: none;
+}
+#identity{
+    background: goldenrod;
+    padding: 10px;
+    margin: 0 10px 0 0;
+    border-radius: 5px;
+    list-style: none;
+}
+#operational{
+    background: goldenrod;
+    padding: 10px;
+    margin: 0 10px 0 0;
+    border-radius: 5px;
+    list-style: none;
+}
+.interestSection{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    padding: 10px 0;
+    margin: 10px 0;
+    align-items: center;
+}
+iframe{
+    margin: 80px 40px;
+    border-radius: 10px;
+}
+#homePage{
+    margin: 20px;
+}
+footer{
+    text-align: center;
+    background: brown;
+    padding: 10px 10px;
+    margin-top: 60px;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+}
+@media (max-width: 768px){
+
+    .profileSection{
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .interestSection{
+        grid-template-columns: 1fr;
+    }
+
+    img{
+        width: 150px;
+        height: 150px;
+    }
+
+    .profileSection{
+        font-size: 18px;
+    }
+}

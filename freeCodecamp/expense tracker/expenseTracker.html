@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Tracker</title>
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Expense Tracker App</h1>
+        <input type="text" id="expenseName"><br>
+        <input type="text" id="expenseAmount">
+        <div id="displayExpense"></div>
+        <p id="displayTotal"></p>
+        <button id="addExpenses">Add Expenses</button>
+    </div>
+
+    <script>
+        
+        let expenses = [];
+        let total = 0;
+
+        let expenseName = document.getElementById("expenseName");
+        let expenseAmount = document.getElementById("expenseAmount");
+        let displayExpense = document.getElementById("displayExpense");
+        let displayTotal = document.getElementById("displayTotal");
+        let addExpenses = document.getElementById("addExpenses");
+
+        function expenseTrackerFunction(){
+
+              if(expenses.length == ){
+                alert("please insert the data.");
+                return;
+            }
+
+            expenses.push({`${expenseName.value} - ${Number(expenseAmount.value)}`});
+
+            total += Number(expenseAmount.value);
+
+            for(let num = 0; num < expenses.length; num++){
+                displayExpense.innerHTML = expenses[num];
+            }
+
+            displayTotal.innerHTML = total;
+
+        }
+
+        addExpenses.addEventListener("click", expenseTrackerFunction);
+
+    </script>
+</body>
+</html>

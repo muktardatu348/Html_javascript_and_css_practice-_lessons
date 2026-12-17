@@ -1,0 +1,127 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+.hdrs{
+    box-sizing: border-box;
+    display: grid;
+    grid-template-columns: 30% 30% 40%;
+    padding: 5px;
+    background: black;
+    color: white;
+    position: relative;
+    width: 100%;
+}
+.hdrs h3{
+    font-family:serif;
+    color: green;
+    text-align: center;
+}
+.hdrs h2{
+    color: orange;
+    text-align: center;
+}
+a:hover{
+    color: purple;
+}
+ul{
+    text-align: center;
+    display: grid;
+    grid-template-columns: 25% 25% 25%;
+    gap: 5px;
+    margin-left: 60px;
+    text-decoration: none;
+}
+ul a, ul li{
+    text-decoration: none;
+    list-style-type: none;
+    color: white;
+}
+.student-group{
+    display: block;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    margin: 20px;
+
+}
+.student-group h1{
+    font-size: 24px;
+    font-weight: 600;
+    padding: 40px 0 0 8px;
+    border-bottom: 2px solid rgba(128, 128, 128, 0.879);
+}
+.student-group label{
+    margin: 10px;
+    width: 10px;
+}
+.student-group input{
+    margin: 10px;
+    width: 50%;  
+    padding: 5px; 
+}
+.html-group{
+    display: block;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    margin: 20px;
+}
+.html-group h1{
+    font-size: 24px;
+    font-weight: 600;
+    padding: 0 0 0 8px;
+    border-bottom: 2px solid rgba(128, 128, 128, 0.879);
+    margin-bottom: 10px;
+}
+.html-group h3{
+    margin: 10px 0;
+    font-family: 600;
+}
+.html-group p{
+    font-size: 14px;
+    padding-bottom: 5px;
+}
+.css-group{
+    display: block;
+    justify-content: center;
+    align-items: center;
+    padding: 0 20px;
+    margin: 20px;
+}
+.css-group h1{
+    font-size: 24px;
+    font-weight: 600;
+    padding: 0 0 0 8px;
+    border-bottom: 2px solid rgba(128, 128, 128, 0.879);
+    margin-bottom: 10px;
+}
+.css-group select{
+    width: 80px;
+    margin-bottom: 10px;
+    width: 120px;
+    padding: 2px;
+}
+.css-group textarea{
+    padding: 0 10px;
+    background: white;
+    border-radius: 5px;
+    width: 280px;
+    border: 2px solid rgba(128, 128, 128, 0.879);
+}
+button{
+    padding: 10px 80px;
+    margin:10px  40%;
+    text-align: center;
+    background: rgb(133, 132, 132);
+    border-radius: 5px;
+    cursor: pointer;
+    border: none;
+    background: orange;
+    font-size: 18px;
+    font-weight: bold;
+}

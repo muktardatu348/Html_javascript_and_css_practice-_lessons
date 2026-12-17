@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Array Accessing</title>
+</head>
+<body>
+    <h1>Javascript Arrays</h1>
+    <h2>Looping An Array</h2>
+    <p id="demo"></p>
+    <h1>Javascript Arrays</h1>
+    <h2>Looping An Array</h2>
+    <p id="demo1"></p>
+    <h1>Javascript Arrays</h1>
+    <h2>Looping An Array</h2>
+    <p id="demo2"></p>
+    <script>
+        const fruits = ["Banana", "Orange", "Apple", "Mango"];
+        let text = "<ul>";
+        for (let i = 0; i <fruits.length; i++ ){
+            text += "<li>" + fruits[i] + "</li>"; 
+            }
+        text += "</ul";
+
+    document.getElementById("demo").innerHTML = text;
+
+
+const fruits1 = ["Banana", "Orange", "Apple", "Mango"];
+
+let text1 = "<ul>";
+fruits1.forEach(myFunction);
+text1 += "</ul>";
+
+document.getElementById("demo1").innerHTML = text1;
+
+function myFunction(value) {
+  text1 += "<li>" + value + "</li>";
+} 
+
+let x = "";
+let myobj = {
+    name:"John",
+    age:70,
+    car:[
+        {name:"Ford", models:["Fiesta", "Focus", "Mustang"]},
+        {name:"Corola", models:["X2", "546", "Must"]},
+        {name:"Hilux", models:["sta", "Foms", "ustang"]}
+    ]
+}
+
+for (let i in myobj.car){
+    x += "<h1>" + myobj.car[i].name + "</h1>";
+    for (let j in myobj.car[i].models) {
+    x += myObj.car[i].models[j] + "<br>";
+  }
+}
+
+document.getElementById("demo2").innerHTML = x;
+    </script>
+</body>
+</html>

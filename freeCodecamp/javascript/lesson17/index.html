@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rest parameters</title>
+</head>
+<body>
+    <h1>Javascript function</h1>
+    <h2>The rest - parameters</h2>
+    <p>The Rest parameters (...) allows a function to treat an indefinite number of aruements as an array: </p>
+    <p id="demo"></p>
+    <p id="demo1"></p>
+    <p id="demo2"></p>
+        <p id="demo3"></p>
+        <p id="demo4"></p>
+    <script>
+        function myfunction(...args){
+            let sum = 0;
+            for (let arg of args) sum += arg;
+            return sum;
+        }
+        let total = myfunction(34, 54, 89, 74, 36);
+        document.getElementById("demo").innerHTML = total;
+
+
+
+        function myfunction2(...args){
+            let sum2 = 0;
+            for (let arg = 0; arg < args.length; arg++){
+            sum2 += args[arg];
+        
+        }
+           return sum2;
+    }
+        let total1 = myfunction2(34, 54, 89, 74, 36);
+        document.getElementById("demo1").innerHTML = total1;
+
+
+        const add = function add(a, b) {return a + b;};
+        let z = add(4, 7);
+        document.getElementById("demo2").innerHTML = z;
+// add computes the product of a and b
+const multiply = (a, b) => a * b;
+let result = multiply(4, 5);
+document.getElementById("demo3").innerHTML = "The product is: " + result
+
+
+
+let person = {
+    Firstname:"John",
+    Lastname:"Doe",
+    age:65,
+    fullname: function(){
+        return this.Firstname + " " + this.Lastname + " " + this.age = 83  
+      }
+}
+
+document.getElementById("demo4").innerHTML = person.fullname;
+    </script>
+</body>
+</html>

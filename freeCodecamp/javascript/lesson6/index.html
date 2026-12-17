@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>operators</title>
+</head>
+<body>
+    <h1>Javascript Operators</h1>
+    <p>Assigning Javascript with Html</p>
+    <p id="demo"></p>
+    <p id="demoo"></p>
+    <button type="submit" onclick="myfunction()">Calculation</button>
+    <script>
+
+    function myfunction(){
+    
+    let x = 10;
+    let y = 12;
+
+    let Addition = x + y;
+    let product = x * y;
+    let subtraction = x - y;
+    let division = x / y;
+
+    console.log("Here are the options avavilable:")
+    console.log("1  Addition")
+    console.log("2  product")
+    console.log("3  subtraction")
+    console.log("4  division")
+
+    let choice = Number(prompt("Enter the choice: "))
+    if (choice == 1){
+        console.log("The Sum of the numbers wiil be: " + Addition)
+    }else if (choice == 2){
+        console.log("The product of the numbers wiil be: " + product)
+    }else if (choice == 3){
+        console.log("The Subtraction of two numbers wiil be: " +subtraction)
+    }else{
+        console.log("The quotient of the numbers wiil be: " + division)
+    }
+}
+    </script>
+</body>
+</html>

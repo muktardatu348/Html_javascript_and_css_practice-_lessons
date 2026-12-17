@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Time based Greeting</title>
+</head>
+<body>
+    <h1>Javascript if...else</h1>
+    <p>A time based greeting</p>
+    <p id="demo"></p>
+    <script>
+        let time = new Date().getHours();
+        let greeting;
+        if (time <= 10){
+            greeting = "It's " + new Date().getHours() +  ":00PM now,  Good morning.";
+        }else if (time < 20){
+            greeting = "It's " + new Date().getHours() +  ":00PM now,  Good day.";
+        }else{
+            greeting = "It's " + new Date().getHours() +  ":00PM now,  Good evening.";
+        }
+        document.getElementById("demo").innerHTML = greeting;
+    </script>
+</body>
+</html>

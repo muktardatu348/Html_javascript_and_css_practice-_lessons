@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Is a good day?</title>
+</head>
+<body>
+    <h1>Javascript if</h1>
+    <p>Display a "Good day" if the hour is less than 18:00</p>
+    <p class="demo">Good day!</p>
+    <script>
+        if (new Date().getHours() < 18){
+            document.getElementById('demo').innerHTML = "Good evening!"
+        }
+    </script>
+</body>
+</html>

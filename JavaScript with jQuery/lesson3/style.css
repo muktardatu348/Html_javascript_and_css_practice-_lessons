@@ -1,0 +1,15 @@
+.p1{
+    border-radius: 5px;
+    box-sizing: border-box;
+    width: 20%;
+    padding: 5px;
+    text-align: center;
+}
+.p2{
+    display: none;
+    opacity: 0;
+
+}
+.container{
+    background: blue;
+}

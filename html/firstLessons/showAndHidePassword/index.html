@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HideShowPassword</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="input-box">
+        <input type="password" placeholder="password" id="password">
+        <img src="HideIcon.jpg" id="eyeIcon">
+    </div>
+
+    <script>
+        let password = document.getElementById('password');
+        let eyeIcon = document.getElementById('eyeIcon');
+
+    eyeIcon.onclick = function(){
+        if(password.type == "password"){
+            password.type = "text";
+            eyeIcon.src = "showIcon.jpg";
+        }else{
+            password.type = "password";
+            eyeIcon.src = "hideIcon.jpg"
+        }
+    }
+    </script>
+</body>
+</html>

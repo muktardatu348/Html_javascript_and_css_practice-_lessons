@@ -1,0 +1,85 @@
+body{
+    padding: 0;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
+}
+.container{
+    width: 70%;
+    max-height: 100vh;
+    border: 1px solid rgba(128, 128, 128, 0.21);
+    margin: 20px auto;
+    border-width: 2px;
+    padding: 0 20px;
+}
+.container h2{
+    text-align: center;
+}
+.container label{
+    font-size: 14px;
+    font-weight: 700;
+}
+.container input{
+    width: 100%;
+    margin: 5px 0;
+    border: 2px solid rgb(247, 95, 68);
+    padding: 2px 0;
+    border-radius: 5px;
+}
+.container select{
+    width: 100%;
+    padding: 5px 0;
+    border: 2px solid rgb(247, 95, 68);
+    border-radius: 5px;
+    margin-bottom: 10px 0;
+}
+.container fieldset{
+    width: 100%;
+    padding:5px 0;
+    display: flex;
+    margin: 10px 0;
+    border-radius: 5px;
+}
+.radio-group input[type="radio"]:checked{
+    border-color: green;
+    background: green;
+
+}
+.container fieldset legend{
+    font-size: 12px;
+    font-weight: 700;
+}
+.container fieldset label{
+    width: 100%;
+    padding: auto;
+    color: rgb(5, 179, 5);
+}
+.container fieldset input{
+    padding: 0;
+    margin: 0;
+    color: rgba(2, 160, 13, 0.765);
+}
+
+.container textarea{
+    width: 100%;
+    padding: 3px 0;
+    border: 2px solid rgb(247, 95, 68);
+    border-radius: 5px;
+    margin: 10px 0;
+    color: gray;
+    font-weight: 600;
+}
+.container button{
+    padding: 10px 30px;
+    width: 100%;
+    background: rgb(2, 169, 2);
+    color: rgba(255, 255, 255, 0.781);
+    font-weight: 600;
+    border: none;
+    padding: 8px;
+    border-radius: 5px;
+    margin-bottom: 16px;
+}
+.container button:hover{
+    background: gray;
+}

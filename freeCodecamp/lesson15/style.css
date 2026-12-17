@@ -1,0 +1,118 @@
+body{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    background: black;
+}
+.container{
+    width: 80%;
+    padding: 10px 20px;
+    margin: 20px;
+}
+.container label{
+    font-weight: 600;
+    text-shadow: 3px 4px 5px black;
+}
+h1{
+    text-align: center;
+    font-weight: 700px;
+    font-size: 50px;
+    background: blue;
+    border-radius: 10px;
+    box-shadow: 0 0 10px 10px gray;
+}
+p{
+    font-size: 20px;
+    font-weight: 600;
+    text-shadow: 3px 4px 5px orange;
+}
+.first-div{
+    border: 2px solid white;
+    border-radius: 10px;
+    padding: 10px;
+    margin: 10px auto;
+}
+.first-div input{
+    padding: 5px;
+    margin: 5px auto;
+    width: 100%;
+    box-sizing: border-box;
+    border: none;
+    outline: 0;
+    border-radius: 5px;
+    font-size: 24px;
+    background: rgb(46, 46, 138);
+    color: white;
+}
+.first-div label{
+    font-weight: bold;
+}
+fieldset{
+    border-radius: 10px;
+    padding: 10px;
+    font-size: 24px;
+}
+fieldset legend{
+    font-size: 20px;
+    font-weight: 600;
+}
+.dfrnt-options{
+    border: 2px solid white;
+    margin:10px 0;
+    border-radius: 10px;
+    padding: 10px;
+}
+.dfrnt-options label, .dfrnt-options input{
+    padding: 10px 0;
+    margin-top: 20px;
+    width: 50%;
+    font-weight: 600;
+    outline: 0;
+    border-radius: 10px;
+    outline: 0;
+    border: none;
+    color: white;
+}
+.dfrnt-options #No{
+    margin: 10px 0;
+}
+label textarea{
+    padding: 10px;
+    margin: 10px 0 20px;
+    border-radius: 5px;
+    border: transparent;
+    outline: 0;
+    font-size: 24px;
+    background: rgb(46, 46, 138);
+    color: white;
+}
+#checkbox-group{
+    margin: 40px 0;
+    padding: 10px 0px;
+
+}
+.container button{
+    margin: 50px 45%;
+    padding: 15px 40px;
+    border-radius: 10px;
+    background: blue;
+    outline: 0;
+    border: none;
+}
+button:hover{
+    background: rgba(0, 0, 255, 0.596);
+}
+.container a{
+    text-decoration: none;
+    border-bottom: 2px solid white;
+    padding-bottom: 2px;
+    border-width: 3px;
+    color: blue;
+    font-weight: 700;
+    font-style: oblique;
+}
+a:hover{
+    transform: scale(1.1);
+}

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+     <h1>Javascript functions</h1>
+    <p>Finding the largest number</p>
+    <p id="demo"></p>
+    <p id="demo1"></p>
+    <script type="text/javascript">
+      function myfunction(){
+        let max = -Infinity;
+        for (let i = 0; i < arguments.length; i++){
+            if (arguments[i] > max){
+                max = arguments[i];
+            }
+        }
+        return max;
+      }
+      max_value = myfunction(4,6,3,6,8,88,0);
+      document.getElementById("demo").innerHTML = max_value;
+
+
+//This one is best for comparison...Use this one.
+    function myfunction(...Number){
+        let max = -Infinity;
+        for (let i = 0; i < Number.length; i++){
+            if (Number[i] > max){
+                max = Number[i];
+            }
+        }
+        return max;
+      }
+      max_value = myfunction(4,6,3,6,8,88,888,0);
+      document.getElementById("demo1").innerHTML = max_value;
+
+    </script>
+</body>
+</html>

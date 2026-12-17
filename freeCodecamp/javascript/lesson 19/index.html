@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>for loops</title>
+</head>
+<h1>Javascript Arrays</h1>
+<h2>the for loops</h2>    
+<p>Call  a function once for each array element</p>
+<p id="demo"></p>
+<p id="demo1"></p>
+<p id="demo2"></p>
+<p id="demo3"></p>
+<p id="demo4"></p>
+<script>
+    const numbers = [45, 4, 9, 16, 25];
+    let text = "";
+    numbers.forEach(myfunction);
+    document.getElementById("demo").innerHTML = text + "<br>" + numbers;
+
+    function myfunction(value, index, array){
+        text += "<h1>" + value + "</h1>" + "<br>";
+    };
+
+    const Numan = numbers.flatMap(x => [x, x * 10]);
+    document.getElementById("demo1").innerHTML = "<br>" + Numan;
+
+    const nwa = numbers.map(myfunction1);
+    function myfunction1(value, index, array){
+        return value * 2;
+    }
+    document.getElementById("demo2").innerHTML = "<br>" + nwa + "<br>";
+
+const arr1 = [1, 2, 3];
+const arr2 = [4, 5, 6];
+const arr3 = [...arr1, ...arr2];
+document.getElementById("demo3").innerHTML = arr3; 
+const numbers1 = [23,55,21,87,56];
+let minimum = Math.min[...numbers1];
+document.getElementById("demo4").innerHTML = ; 
+</script>
+</body>
+</html>

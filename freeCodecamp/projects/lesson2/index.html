@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>my profile</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header class="headersection">
+    <h1>Muktar Suleyman</h1>
+    <p>Software engineering student at Adama science and technology university.</p>
+    </header>
+    <main>
+    <section class="profileSection">
+    <img src="myPhoto.jpg" alt="my profile photo" width="200" height="200">
+    <p>I am a software engineering student at <span> Adama science and technology university.</span>    I am aspiring to be good in all software development and security.</p>
+     </section>
+     <section id="needCons">
+    <h4>Want to have detail information to take these courses?</h4><a href="mailto:mktrsl0695@gmail.com">Contact me</a>
+    </section>
+    <section class="interestSection">
+        <div class="card1">Cyber Security: Cyber security (or cybersecurity) is the practice of protecting computers, networks, software, and data from unauthorized access, attacks, damage, or theft.</div>
+        <div class="card2">Development: t refers to the process of designing, building, testing, and maintaining software, websites, mobile apps, or computer systems.</div>
+        <div class="card3">Data science: is the field of extracting useful insights, patterns, and predictions from data using statistics, programming, and machine learning. It helps organizations make better decisions based on evidence rather than intuition.</div>
+        <div class="card4" id="card4">Machine learning: Machine learning (ML) is a branch of artificial intelligence (AI) that enables computers to learn patterns from data and make predictions or decisions without being explicitly programmed for every task.</div>
+    </section>
+    <section class="contactSection">
+        <form action="">
+        <label for="name">Name: </label>
+        <input type="text" id="name" required>
+        <label for="email">Email: </label>
+        <input type="email" id="email" required>
+
+        <label for="">Your preference:</label><br>
+
+    <div id="majorChoose">
+        
+        <label >
+          <input type="checkbox" name="course" value="Cyber Security">
+            Cyber Security
+        </label><br>
+    
+        <label for="">
+          <input type="checkbox" name="course" value="Development">
+            Development
+        </label><br>
+    
+        <label for="">
+          <input type="checkbox" name="course" value="Data science">
+            Data Science
+        </label><br>
+        
+        <label for="">
+          <input type="checkbox" name="course" value="Machine learning">
+            Machine Learning
+        </label><br>
+
+    </div>
+        <label for="message">Message:</label><br>
+        <textarea name="message" id="message" cols="30" rows="5"></textarea><br>
+        <button type="submit" id="btn">submit</button>
+        </form>
+    </section>
+    <section id="moreInfo">
+        <h3>need more info:</h3>
+        <ul>
+        <li><a href="index1.html">Cyber security</a></li>
+        <li> <a href="index2.html">web development</a></li>
+        <li> <a href="index3.html">Data science</a></li>
+        <li> <a href="index4.html">Machine Learning</a></li>
+    </ul>
+        
+    </section>
+</main>
+<footer>
+    <p>Muktar &copy; 2026, my website</p>
+</footer>
+</body>
+</html>

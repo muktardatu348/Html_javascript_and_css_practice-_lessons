@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+  <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
+  <title>Digital clock</title>
+  <style>
+  .container{
+    padding: 50px 30px;
+    margin: 20px auto;
+    width: 270px;
+    height:75vh;
+    color: green;
+    background: tomato;
+    text-align: center;
+    box-shadow: 10px 10px 10px black;
+    border-radius: 20px;
+    
+  }
+  h1{
+    color: yellow;
+    font-size: 36px;
+    font-weight: bolder;
+    text-shadow: 0 0 10px black;
+    
+  }
+  #demo{
+    font-size: 40px;
+    font-weight: 800;
+    margin-bottom: 10px;
+    
+    
+  }
+  #alarmTime{
+    margin: 40px;
+  }
+   
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Digital Clock</h1>
+    <p id="demo"></p>
+    <input type="time" id="alarmTime">
+    <button id="setAlarm">Set Alarm</button>
+    <audio id="alarmSound" src="alarm.mp3" preload="auto"></audio>
+  </div>
+  <script>
+let alarmActive = false;
+let currentTime;
+let alarmTime = "";
+
+let setAlarm = document.getElementById("setAlarm");
+let alarmInput = document.getElementById("alarmTime");
+let alarmSound = document.getElementById("alarmSound");
+
+
+setAlarm.addEventListener("click", function () {
+    if (alarmInput.value === "") {
+        alert("Please choose an alarm time");
+        return;
+    }
+
+    alarmTime = alarmInput.value;
+    alarmActive = true;
+    alert("Alarm set for " + alarmTime);
+});
+      
+
+function myfun(){
+    const d = new Date();
+
+    let seconds = d.getSeconds();
+    let minutes = d.getMinutes();
+    let hours = d.getHours();
+
+    let secondsDisplay = seconds;
+    let minutesDisplay = minutes;
+    let hoursDisplay = hours;
+
+    if(seconds < 10) secondsDisplay = "0" + seconds;
+    if(minutes < 10) minutesDisplay = "0" + minutes;
+    if(hours < 10) hoursDisplay = "0" + hours;
+
+
+    currentTime = hoursDisplay + ":" + minutesDisplay;
+
+
+    if (alarmTime === currentTime && alarmActive) {
+    alarmSound.play().catch(function(error){
+    console.log("Audio could not play:", error);
+});
+
+    setTimeout(function(){
+        alarmSound.pause();
+        alarmSound.currentTime = 0;
+    }, 10000);
+
+    alarmTime = "";
+    alarmActive = false;
+    alarmInput.value = "";
+}
+
+
+    document.getElementById("demo").innerHTML =
+    hoursDisplay + ":" + minutesDisplay + ":" + secondsDisplay;
+}
+
+
+myfun();
+setInterval(myfun, 1000);
+  </script>
+</body>
+</html>

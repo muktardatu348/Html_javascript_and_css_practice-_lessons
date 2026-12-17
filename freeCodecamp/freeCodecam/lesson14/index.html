@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Web Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="hdrs">
+            <h3>free codecamp</h3>
+            <h2>HTML/CSS</h2>
+            <div class="infos">
+                <ul>
+                    <li><a href="">INFO</a></li>
+                    <li><a href="">HTML</a></li>
+                    <li><a href="">CSS</a></li>
+                </ul>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="student-group">
+            <h1>Student Info</h1>
+            <form action="">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name">
+                <br>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email">
+                <br>
+                <label for="birthDate">Date of birth:</label>
+                <input type="date" id="birthDate" name="Bitrhdate">
+            </form>
+        </section>
+
+        <section class="html-group">
+            <h1>HTML</h1>
+            <h3>Question #1</h3>
+            <p>The legend element represent a caption for the content of its parent fieldset element</p>
+            <form action="">
+                <input type="radio" name="html">
+                <label for="">True</label>
+                <br>
+                <input type="radio" name="html">
+                <label for="">False</label>
+            </form>
+
+            <br>
+            <h3>Question #2</h3>
+            <p>The label element nesting an input element is required to have a for attribute with the same values as the input's id</p>
+            <form action="">
+                <input type="radio" name="css">
+                <label for="">True</label>
+                <br>
+                <input type="radio" name="css">
+                <label for="">False</label>
+            </form>
+        </section>
+        <section class="css-group">
+            <h1>CSS</h1>
+            <p>Can the CSS margin properly accept negative values?</p>
+            <form action="">
+                <select name="" id="">
+                    <option value="">Select an option</option>
+                    <option value="">Yes</option>
+                    <option value="">No</option>
+                </select>
+                <br>
+                <label for="message">Do you have any questions:</label><br>
+                <textarea name="message" id="message" cols="20px" rows="4px"></textarea>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <button type="submit">Send</button>
+    </footer>
+</body>
+</html>

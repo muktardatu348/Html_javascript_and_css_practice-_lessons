@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>While loop</title>
+</head>
+<body>
+    <h1>The loops</h1>
+    <h2>The while loop</h2>
+    <p id="demo"></p>
+    <br><br>
+    <h1>The loops</h1>
+    <h2>The do - while loop</h2>
+    <p id="demo2"></p>
+    <h2>The break statement in a loop</h2>
+    <p id="demo3"></p>
+    
+    <h2>The continue statement in a loop</h2>
+    <p id="demo4"></p>
+    <h2>The string statement</h2>
+    <p id="demo5"></p>
+    <h2>javascript template string</h2>
+    <p id="demo6"></p>
+    <script>
+        let i = 1;
+        let text = " ";
+        while (i <= 10){
+            text += "The number is " + i + "<br>";
+            i++;
+        }
+        document.getElementById("demo").innerHTML = text;
+
+        do {
+            text += "The number is " + i + "<br>";
+            i++;
+        }while (i <= 10);
+        document.getElementById("demo2").innerHTML = text;
+
+
+        text3 = " "
+        for (let i = 0; i < 10; i++) {
+            text3 += "The number is " + i + "<br>";
+        if (i === 3) { break;}
+        }
+
+        document.getElementById("demo3").innerHTML = text3;
+
+
+let text4 = " ";
+loop1: for (let j = 1; j < 5; j++) {
+  loop2: for (let i = 1; i < 5; i++) {
+    if (i === 3) { continue loop1; }
+    text4 += i + "<br>";
+  }
+
+}
+document.getElementById("demo4").innerHTML = text4;
+
+let text5 = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
+document.getElementById("demo5").innerHTML = text5.length;
+
+
+
+let header = "Template Strings";
+let tags = ["template strings", "javascript", "es6"];
+
+let html = `<h2>${header}</h2><ul>`;
+
+for (const x of tags) {
+  html += `<li>${x}</li>`;
+}
+
+html += `</ul>`;
+document.getElementById("demo6").innerHTML = html;
+</script>
+    
+</body>
+</html>

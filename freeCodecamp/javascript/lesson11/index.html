@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For loop</title>
+</head>
+<body>
+    <h1>Javascript loop</h1>
+    <h2>The for loop</h2>
+    <p id="demo"></p>
+    <script>
+        let text = " ";
+        const cars = ["BMW", "Volvo", "Saab", "Ford", "Fiat", "Audi"];
+        for (let i = 0; i < cars.length; i++){
+            text += cars[i] + "<br>";
+        }
+        document.getElementById('demo').innerHTML = text;
+    </script>
+</body>
+</html>

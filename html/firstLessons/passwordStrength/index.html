@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>password Strength</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="input-box">
+          <input type="password" placeholder="password" id="password">
+          <button type="submit"><img src="Icon2.jpg"></button>
+          <p id="message">Password is <span id="strength"></span></p>
+        </div>
+       
+    </div>
+
+<script>
+    let password = document.getElementById('password');
+    let mess = document.getElementById('message');
+    let str = document.getElementById('strength');
+
+    password.addEventListener('input', ()=>{
+        if(password.value.length > 0){
+            mess.style.display = "block";
+
+        }else{
+              mess.style.display = "none";
+        }
+
+        if(password.value.length < 4 ){
+            str.innerHTML = "Weak";
+            password.style.borderColor = "red";
+            mess.style.color = "red";
+        }else if(password.value.length >= 4 && password.value.length < 8){
+            str.innerHTML = "medium";
+            password.style.borderColor = "orange";
+            mess.style.color = "orange";
+        }else{
+            str.innerHTML = "Strong";
+            password.style.borderColor = "blue";
+            mess.style.color = "blue";
+        }
+    })
+
+
+</script>
+</body>
+</html>

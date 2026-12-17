@@ -1,0 +1,47 @@
+@media(min-width:78px){
+     .container{
+    background-image: url(ab.png);
+ display: flex;
+ align-items: flex-end;
+ flex-direction: row row-reverse;
+ }
+ .container div{
+     border: 1px solid black;
+     padding: 10px;
+ }
+ .box-1{
+flex: 2;
+order: 3;
+ }
+ .box-2{
+flex: 2;
+order: 2;
+ align-items: flex-start;
+ }
+ .box-3{
+    flex: 2;
+    order: 1;
+ }
+
+ .containe{
+     padding: 10px 10px;
+   justify-content: flex-start;
+  display: flex;
+    width: 80%;
+ }
+ .containe div{
+    background-image: url(back.png);
+     border: 1px solid black;
+       margin: 10px;
+       padding: 0%;
+ }
+ .box-4{
+  width: 30%;
+  height: 100%;
+ }
+ .box-6{
+  width: 30%;
+ 
+ }
+
+}

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+         <h1>Javascript Html Event1></h1>
+    <h2>The onclick attribute</h2>
+    <button type="button" onclick="document.getElementById('demo').innerHTML = Date()">Date?</button>
+    <p id="demo"></p>
+
+    
+    <h2>The this object </h2>
+    <button type="button" onclick="this.innerHTML = Date()">Date?</button>
+    <p id="demo"></p>
+
+
+    <h2>using Function</h2>
+    <button type="button" onclick="datefunc()">Date?</button>
+    <script>
+        function datefunc(){
+            document.getElementById("demo2").innerHTML = Date();
+        }
+    </script>
+    <p id="demo2"></p>
+
+    <h2>The event Listener</h2>
+    <button type="button" id="mybtn">Date?</button>
+    <p id="demo3"></p>
+    <script>
+           function myfun(){
+            document.getElementById("demo3").innerHTML = Date();
+        }
+        let btn = document.getElementById("mybtn");
+        btn.addEventListener("click", myfun);
+     
+
+    </script>
+</body>
+</html>

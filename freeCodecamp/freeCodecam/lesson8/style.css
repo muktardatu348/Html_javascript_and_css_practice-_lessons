@@ -1,0 +1,40 @@
+body{
+ 
+    background: pink;
+    padding-top: 50px;
+    padding-bottom: 50px;
+    margin: 0 auto;
+    width: 90vw;
+    min-height:  calc(100vh - 100px);
+}
+img{
+        padding-left: -20px;
+}
+h1{
+    font-size: 30px;
+    width: 450px;
+    padding: 20px auto;
+    padding-left:  70px;
+}
+hr{
+    width: 100%;
+}
+section{
+    width: 49%
+}
+div {
+    display: flex;
+    padding: auto 250px;
+}
+div .sec2,div .sec1, div .sec3{
+     padding: 10px 0;
+}
+div h2{
+      font-size: 18px;
+}
+header{
+     padding: auto 250px;
+}
+footer{
+    text-align: center;
+}

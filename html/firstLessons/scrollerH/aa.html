@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Scroll Image Horizontally</title>
+    <link rel="stylesheet" href="aa.css">
+</head>
+<body>
+    
+<div class="gallery-wrap">
+    <img src="left.jpg" id="leftbtn">
+        <div class="gallery">
+        <div>
+            <img src="m.jpg" alt="">
+            <img src="n.png" alt="">
+            <img src="c.jpeg" alt="">
+        </div>
+              <div>
+            <img src="d.png" alt="">
+            <img src="e.jpg" alt="">
+        </div>
+              <div>
+            <img src="f.jpg" alt="">
+            <img src="g.jpg" alt="">
+            <img src="g (2).jpg" alt="">
+
+              </div>
+                <div>
+            <img src="h.jpg" alt="">
+            <img src="c.jpg" alt="">
+              <img src="h.jpg" alt="">  
+              </div>
+        
+        <div>  
+        <div>
+                <img src="m.jpg" alt="">
+                  <img src="k.jpg" alt="">
+        </div>
+
+              
+                
+        </div>
+      
+        </div>
+     <img src="right.jpg" id="rightbtn">
+
+        <h1></h1>
+
+</div> 
+<h1>Tap the <span>icon</span> to scroll <br>Horizontally..</h1>
+<script>
+    let scrollContainer = document.querySelector(".gallery");
+    let leftbtn = document.getElementById("leftbtn");
+    let rightbtn = document.getElementById("rightbtn");
+
+    scrollContainer.addEventListener("wheel", (evt) => {
+        evt.preventDefault();
+        scrollContainer.scrollLeft += evt.deltaY;
+    });
+    leftbtn.addEventListener("click", ()=>{
+        scrollContainer.style.scrollBehavior = "smooth"
+        scrollContainer.scrollLeft += 900;
+    })
+
+    rightbtn.addEventListener("click", () => {
+        scrollContainer.scrollLeft -= 900;
+    });
+</script>
+</body>        
+</html>

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Javascript Event</title>
+</head>
+<body>
+    <h1>Javascript event</h1>
+    <h2>Blocking event</h2>
+    <a href="https://www.w3schools.com" id="link">Go to W3Schools</a>
+    <p id="demo"></p>
+    <script>
+        const link = document.getElementById("link");
+        link.addEventListener("click", function (event) {
+            event.preventDefault();
+
+            document.getElementById("demo").innerHTML = "Link blocked!";
+        })
+    </script>
+</body>
+</html>

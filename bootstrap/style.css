@@ -1,0 +1,6 @@
+@media (min-width: 768px) {
+    .my-paragraph {
+        color: blue !important;
+        background: gray !important;
+    }
+}

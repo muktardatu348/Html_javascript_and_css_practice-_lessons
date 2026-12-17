@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Javascript validation form</h1>
+    <p>Please input the number between 1 and 10: </p>
+    <input type="text" id="numb">
+    <button onclick="myfunction()">Submit</button>
+    <p id="demo"></p>
+
+    <script>
+        function myfunction(){
+            let x = document.getElementById("numb").value;
+
+            let text = "";
+            if (isNaN(x)||x < 1||x > 10){
+                text = "Input not valid";
+            }else{
+                text = "Input Ok!";
+            }
+            document.getElementById("demo").innerHTML = text;
+        }
+    </script>
+</body>
+</html>

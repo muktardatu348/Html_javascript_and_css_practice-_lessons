@@ -1,0 +1,86 @@
+body{
+    background-color: #333;
+    color: #fff;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1.6rem;
+    padding: 0;
+    margin: 0;
+   background-image: url(netflix.jpg);
+   z-index: 1;
+    box-shadow: 0px 0px 10px black;
+}
+.container{
+    width: 100%;
+    padding: 0;
+    overflow: hidden;
+}
+#showcase{
+    display: grid;
+    grid-template-columns: 4fr 1fr;
+    padding: 10px;
+}
+#showcase img{
+    align-items: center;
+    text-align: center;
+    position: relative;
+    display: block;
+    margin: auto;
+    height: 60px;
+    width: 200px;
+    padding-left: 120px;
+    position: relative;
+    z-index: 10;
+    background-color: transparent;
+}
+ button{
+    background-color: rgb(231, 3, 3);
+    color: white;
+
+}
+#showcase button{
+    font-size: 1.1rem;
+    border-radius: 5px;
+    background-color: rgb(214, 9, 9);
+    color: rgb(219, 202, 202);
+    padding: 0;
+    margin-left: 140px;
+    height: 30px;
+    width: 90px;
+}
+section{
+    text-align: center;
+}
+section h1{
+     font-size: 50px;
+     color: #cfcfcf;
+}
+section p{
+    color:#c5c5c5;
+    font-size: 15px;
+    padding: 0 ;
+     
+}
+section button{
+    width: 250px;
+    height: 40px;
+    font-size: 15px;
+    text-decoration: none;
+    border: none;
+    margin-top: 20px;
+    border-radius: 2px;
+    p
+}
+.tabs{
+    padding-top: 1rem;
+    border-bottom: 3px solid red;
+
+}
+.tabs .container{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-gap:1rem;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+}

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iterator in javascript</title>
+</head>
+<body>
+    <h1>Javascript Iterators</h1>
+    <h2>The flat Map() method</h2>
+    <p>The flat map() method returns a new iterator with all elements transformed by a flatmap function.</p>
+    <p id="demo"></p>
+    <p id="demo1"></p>
+
+<h1>JavaScript Iterators</h1>
+<h2>The every() Method</h2>
+
+<p>The every() method returns true if all elements in an interator pass a test provided by a function.</p>
+
+<p>Is every element in "123456789" greater than 7 ?</p>
+<p id="demo2"></p>
+
+    <script>
+        let myIterator = Iterator.from([3, 4, 6, 8, 0, 9]);
+     
+        let text = "";
+        for (const x of myIterator){
+            text += x + "<br>";
+        }
+        document.getElementById("demo").innerHTML = text;
+
+        let myIterator1 = Iterator.from([3, 4, 6, 8, 0, 9]);
+
+       const firstFive = myIterator1.drop(5);
+
+        let text1 = "";
+        for (const x of firstFive){
+            text1 += x + "<br>";
+        }
+        document.getElementById("demo1").innerHTML = text1;
+
+
+ 
+
+// Create an Iterator
+const myIterator2 = Iterator.from("123456789");
+
+// Is every Element greater than 7?
+let result = myIterator2.every(x => x > 7);
+
+document.getElementById("demo2").innerHTML = result;
+
+const myIterator3 = Iterator.from([32, 33, 16, 40]);
+
+
+const filtered = myIterator3.filter(x => x > 7);
+let text3 = "";
+for (const x of filtered){
+    text3 += x + "<br>";
+}
+
+
+document.getElementById("demo3").innerHTML = text3;
+
+
+    </script>
+</body>
+</html>

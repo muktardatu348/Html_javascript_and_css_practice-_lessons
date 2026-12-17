@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mouse Events</title>
+    <style>
+        #box{
+            width:200px;height:100px;padding:16px;border:1px solid #000;"
+        }
+    </style>
+</head>
+<body>
+    <div id="box"></div>
+    <script>
+        const box = document.getElementById("box");
+        box.addEventListener("mouseover", function(){
+            box.innerHTML = "Mouse Over Me."
+        });
+
+        const box1 = document.getElementById("box");
+        box1.addEventListener("mouseout", function(){
+            box.innerHTML = "Mouse is out."
+        });
+    </script>
+</body>
+</html>

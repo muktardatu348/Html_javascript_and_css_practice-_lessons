@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weight convrtor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container" id="tohide">
+            <h4>Weight Convertor</h4>
+            <form >
+                <input type="number" id="lbs" placeholder="Enter pounds...">
+            </form>
+    
+            <div class="Tog">
+                <p>Grams:</p>
+                <div id="Tog"></div>
+            </div>
+
+            <div class="Tokg">
+                <p>Kilograms:</p>
+                <div id="tokg"></div>
+            </div>
+
+            <div class="ounces">
+                <p>Ounces:</p>
+                <div id="ounces"></div>
+            </div>
+    </div>
+
+    <script>
+        document.getElementById("lbs").addEventListener('input', function(e){
+        
+            let lbs = e.target.value;
+            document.getElementById('Tog').innerHTML = lbs/0.0022046;
+            document.getElementById('tokg').innerHTML = lbs/2.22046;
+            document.getElementById('ounces').innerHTML = lbs*16;
+            console.log(lbs);
+        });
+    </script>
+</body>
+</html>
